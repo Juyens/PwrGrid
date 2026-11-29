@@ -48,7 +48,7 @@ def download_dataset(lat, lon, radius_km):
   request = Request(
     url,
     data=urlencode({"data": query}).encode("ascii"),
-    headers={"User-Agent": "PwrGrid/0.1 (https://github.com/Juyens/gridbalance)"},
+    headers={"User-Agent": "PwrGrid/0.1 (https://github.com/Juyens/PwrGrid)"},
   )
   try:
     with urlopen(request, timeout=25) as response:
