@@ -9,7 +9,8 @@ import webview
 from gridbalance.api import Api
 
 DEV_SERVER_URL = "http://localhost:5173"
-REPO_ROOT = Path(__file__).resolve().parents[2]
+#Inside PwrGrid.exe the bundled files are unpacked in sys._MEIPASS.
+REPO_ROOT = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parents[2]))
 FRONTEND_BUILD = REPO_ROOT / "frontend" / "dist" / "index.html"
 DATA_DIR = REPO_ROOT / "data" / "peru"
 CASE_PATH = REPO_ROOT / "cases" / "case2383wp.m"
