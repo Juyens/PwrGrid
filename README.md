@@ -48,6 +48,17 @@ Busca **Polonia** o selecciona el marcador **MATPOWER case2383wp** para abrir la
 
 Abre **Escala** para comparar el tamaño de distintas redes y sus tiempos de cálculo en tu computadora.
 
+### Ejecutable para Windows
+
+Para abrir la app en otra computadora sin instalar Python ni Node.js, genera `dist/PwrGrid.exe` (unos 16 MB) desde la carpeta del repositorio:
+
+```powershell
+npm run build --prefix frontend
+uv run --with pyinstaller pyinstaller pwrgrid.spec
+```
+
+El `.exe` trae la interfaz, los datos del Perú y el caso de Polonia. Necesita WebView2 (incluido en Windows 11) e internet para el mapa, el buscador y el modo **Mundo**.
+
 ### Modo desarrollo
 
 Con recarga automática del frontend. En una terminal:
